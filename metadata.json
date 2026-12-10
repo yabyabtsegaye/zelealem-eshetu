@@ -1,0 +1,6 @@
+{
+  "name": "Zelealem Eshetu Coffee Exporter",
+  "description": "Direct-origin Ethiopian green coffee export portal featuring interactive regional mapping, harvest lot specifications, SCA cupping analysis, and sample & container booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
